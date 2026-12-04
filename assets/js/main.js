@@ -149,7 +149,7 @@
       datenschutz: 'Bitte stimmen Sie der Datenschutzerklärung zu.',
       sending: 'Wird gesendet …',
       success: 'Danke! Ihre Anfrage ist angekommen. Wir melden uns schnellstmöglich.',
-      error: 'Das hat leider nicht geklappt. Bitte rufen Sie uns direkt an: <span class="nowrap"><a href="tel:+4917664806445">0176&nbsp;64806445</a></span>.',
+      error: 'Das hat leider nicht geklappt. Bitte rufen Sie uns direkt an: <span class="nowrap"><a href="tel:+4915560406079">01556&nbsp;0406079</a></span>.',
     };
     const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
     const button = form.querySelector('.contact-form__submit');
