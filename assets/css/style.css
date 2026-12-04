@@ -28,7 +28,7 @@
   --container: 1160px;
   --spring: cubic-bezier(.22, 1.2, .36, 1);
   --ease: cubic-bezier(.25, .8, .25, 1);
-  --header-h: 100px;
+  --header-h: 106px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -463,10 +463,10 @@ details p { margin-top: 12px; font-size: .95rem; }
 .footer__social svg { width: 18px; height: 18px; }
 
 /* Logo präsenter: größere Leiste, größeres Logo */
-.header { height: 88px; }
+.header { height: 94px; }
 .header__inner { padding-left: 14px; }
-.header__logo img { width: 76px; }
+.header__logo img { width: 84px; }
 @media (max-width: 860px) {
-  .header { height: 74px; }
-  .header__logo img { width: 62px; }
+  .header { height: 78px; }
+  .header__logo img { width: 68px; }
 }
